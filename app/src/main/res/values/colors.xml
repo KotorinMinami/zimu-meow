@@ -1,0 +1,11 @@
+<resources>
+    <color name="page_bg">#FFF7FA</color>
+    <color name="polka_dot">#FFE6EF</color>
+    <color name="polka_heart">#FFD5E3</color>
+    <color name="brand">#4A3B47</color>
+    <color name="sakura">#FF7EA8</color>
+    <color name="sakura_deep">#F2638F</color>
+    <color name="plum">#4A3B47</color>
+    <color name="plum_soft">#A08F9B</color>
+    <color name="mint">#22A57E</color>
+</resources>

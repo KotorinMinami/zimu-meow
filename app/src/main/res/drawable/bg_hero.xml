@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 头图：樱花粉→薰衣草渐变 + 两个半透明大泡泡（超出圆角的部分由 clipToOutline 裁掉） -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:angle="315" android:centerColor="#FF92B9" android:endColor="#B9A6FF" android:startColor="#FFA6C4" />
+            <corners android:radius="28dp" />
+        </shape>
+    </item>
+    <item android:width="150dp" android:height="150dp" android:gravity="top|end" android:right="-50dp" android:top="-60dp">
+        <shape android:shape="oval">
+            <solid android:color="#1FFFFFFF" />
+        </shape>
+    </item>
+    <item android:width="96dp" android:height="96dp" android:bottom="-40dp" android:gravity="bottom|start" android:left="-30dp">
+        <shape android:shape="oval">
+            <solid android:color="#17FFFFFF" />
+        </shape>
+    </item>
+</layer-list>

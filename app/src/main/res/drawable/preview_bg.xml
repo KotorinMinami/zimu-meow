@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 字幕预览的「小视频画面」：夜空 + 星星 + 睡着的月亮 + 小山坡（底部圆角靠 clipToOutline 裁） -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:angle="270" android:centerColor="#56477F" android:endColor="#2E2542" android:startColor="#7A64A8" />
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
+    <item android:width="150dp" android:height="56dp" android:drawable="@drawable/scene_stars" android:gravity="top|start" android:left="14dp" android:top="10dp" />
+    <item android:width="34dp" android:height="34dp" android:drawable="@drawable/scene_moon" android:gravity="top|end" android:right="16dp" android:top="12dp" />
+    <item android:height="40dp" android:drawable="@drawable/scene_hills" android:gravity="bottom|fill_horizontal" />
+</layer-list>

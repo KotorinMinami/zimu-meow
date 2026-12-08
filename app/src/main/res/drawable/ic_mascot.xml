@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 字幕喵（平时表情）；也是启动图标的前景 -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/mascot_body" />
+    <item android:drawable="@drawable/mascot_face_happy" />
+</layer-list>

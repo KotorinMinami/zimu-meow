@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 滑条轨道：两端圆头（进度用 scale 而不是 clip，右端也保持圆的） -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@android:id/background">
+        <shape android:shape="rectangle">
+            <solid android:color="#FFE6EE" />
+            <corners android:radius="999dp" />
+        </shape>
+    </item>
+    <item android:id="@android:id/progress">
+        <scale android:scaleWidth="100%">
+            <shape android:shape="rectangle">
+                <gradient android:angle="0" android:endColor="#FF7EA8" android:startColor="#FFB3CB" />
+                <corners android:radius="999dp" />
+            </shape>
+        </scale>
+    </item>
+</layer-list>

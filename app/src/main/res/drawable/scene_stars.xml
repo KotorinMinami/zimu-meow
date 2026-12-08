@@ -1,0 +1,13 @@
+<!-- 一小片星空：四角星 + 小圆点 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="150dp"
+    android:height="56dp"
+    android:viewportWidth="150"
+    android:viewportHeight="56">
+    <path android:fillAlpha="0.9" android:fillColor="#FFFFFF" android:pathData="M8,6 Q8,12 14,12 Q8,12 8,18 Q8,12 2,12 Q8,12 8,6 Z" />
+    <path android:fillColor="#FFE9A8" android:pathData="M58,28 Q58,32 62,32 Q58,32 58,36 Q58,32 54,32 Q58,32 58,28 Z" />
+    <path android:fillAlpha="0.75" android:fillColor="#FFFFFF" android:pathData="M104,5 Q104,10 109,10 Q104,10 104,15 Q104,10 99,10 Q104,10 104,5 Z" />
+    <path android:fillAlpha="0.8" android:fillColor="#FFFFFF" android:pathData="M140,36.5 Q140,40 143.5,40 Q140,40 140,43.5 Q140,40 136.5,40 Q140,40 140,36.5 Z" />
+    <path android:fillAlpha="0.6" android:fillColor="#FFFFFF"
+        android:pathData="M28.8,44 A1.2,1.2 0 1,0 31.2,44 A1.2,1.2 0 1,0 28.8,44 Z M78.8,6 A1.2,1.2 0 1,0 81.2,6 A1.2,1.2 0 1,0 78.8,6 Z M120.8,26 A1.2,1.2 0 1,0 123.2,26 A1.2,1.2 0 1,0 120.8,26 Z M34.8,8 A1.2,1.2 0 1,0 37.2,8 A1.2,1.2 0 1,0 34.8,8 Z M88.8,48 A1.2,1.2 0 1,0 91.2,48 A1.2,1.2 0 1,0 88.8,48 Z" />
+</vector>

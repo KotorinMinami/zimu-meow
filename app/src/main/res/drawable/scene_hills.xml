@@ -1,0 +1,9 @@
+<!-- 两层圆圆的小山坡（横向拉伸也不难看） -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="40dp"
+    android:viewportWidth="320"
+    android:viewportHeight="40">
+    <path android:fillColor="#5A4A8C" android:pathData="M0,40 V22 Q50,6 115,18 T235,14 Q285,8 320,20 V40 Z" />
+    <path android:fillColor="#43376B" android:pathData="M0,40 V30 Q70,16 160,28 T320,26 V40 Z" />
+</vector>

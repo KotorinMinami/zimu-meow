@@ -1,0 +1,14 @@
+<!-- 被戳：^ ^ 眼 + 张嘴笑 + 两颗小星星 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <path android:fillColor="#00000000" android:pathData="M38.5,67 Q44,58 49.5,67 M70.5,67 Q76,58 81.5,67"
+        android:strokeColor="#4A3B47" android:strokeLineCap="round" android:strokeWidth="3" />
+    <path android:fillColor="#FF8DB5" android:pathData="M57.5,71 L62.5,71 L60,74 Z" />
+    <path android:fillColor="#FF6F91" android:pathData="M54,75.5 Q60,86 66,75.5 Z"
+        android:strokeColor="#4A3B47" android:strokeLineJoin="round" android:strokeWidth="2.2" />
+    <path android:fillColor="#FFE38A" android:pathData="M111,47 Q111,52 116,52 Q111,52 111,57 Q111,52 106,52 Q111,52 111,47 Z" />
+    <path android:fillColor="#FFE38A" android:pathData="M9,47 Q9,52 14,52 Q9,52 9,57 Q9,52 4,52 Q9,52 9,47 Z" />
+</vector>

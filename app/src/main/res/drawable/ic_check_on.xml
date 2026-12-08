@@ -1,0 +1,10 @@
+<!-- 勾选：粉色方块里一颗白爱心 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="22dp"
+    android:height="22dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path android:fillColor="#FF7EA8" android:pathData="M7,2 H17 A5,5 0 0 1 22,7 V17 A5,5 0 0 1 17,22 H7 A5,5 0 0 1 2,17 V7 A5,5 0 0 1 7,2 Z"
+        android:strokeColor="#F2638F" android:strokeWidth="1.8" />
+    <path android:fillColor="#FFFFFF" android:pathData="M12,18.2 C6.8,14.6 5.2,11.6 6.4,9.2 C7.5,7 10.4,6.8 12,9 C13.6,6.8 16.5,7 17.6,9.2 C18.8,11.6 17.2,14.6 12,18.2 Z" />
+</vector>

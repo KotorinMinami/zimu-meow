@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 分区标题：粉色胶囊 + 内圈白色虚线「缝线」，像布贴；可点击时（开发者小工具）带水波纹 -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="#33F2638F">
+    <item>
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <solid android:color="#FFE3EC" />
+                    <corners android:radius="999dp" />
+                </shape>
+            </item>
+            <item android:bottom="3dp" android:left="3dp" android:right="3dp" android:top="3dp">
+                <shape android:shape="rectangle">
+                    <stroke android:width="1.2dp" android:color="#FFFFFF" android:dashGap="2.5dp" android:dashWidth="3dp" />
+                    <corners android:radius="999dp" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</ripple>

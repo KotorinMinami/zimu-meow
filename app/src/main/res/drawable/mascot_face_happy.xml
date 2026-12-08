@@ -1,0 +1,16 @@
+<!-- 平时：亮晶晶的眼睛 + ω 嘴 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <path android:fillColor="#4A3B47" android:pathData="M38.5,64 A5.5,7 0 1,0 49.5,64 A5.5,7 0 1,0 38.5,64 Z" />
+    <path android:fillColor="#4A3B47" android:pathData="M70.5,64 A5.5,7 0 1,0 81.5,64 A5.5,7 0 1,0 70.5,64 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M44,61 A2,2 0 1,0 48,61 A2,2 0 1,0 44,61 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M76,61 A2,2 0 1,0 80,61 A2,2 0 1,0 76,61 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M41,67.5 A1,1 0 1,0 43,67.5 A1,1 0 1,0 41,67.5 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M73,67.5 A1,1 0 1,0 75,67.5 A1,1 0 1,0 73,67.5 Z" />
+    <path android:fillColor="#FF8DB5" android:pathData="M57.5,71 L62.5,71 L60,74 Z" />
+    <path android:fillColor="#00000000" android:pathData="M53,75 Q56.5,80 60,75 Q63.5,80 67,75"
+        android:strokeColor="#4A3B47" android:strokeLineCap="round" android:strokeLineJoin="round" android:strokeWidth="2.4" />
+</vector>

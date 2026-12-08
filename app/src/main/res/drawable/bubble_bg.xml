@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 对话气泡：左上角一个小尖角指向字幕喵（尖角中心 x=46dp，正对 92dp 宽的吉祥物）。用的 TextView 顶部内边距要多留 9dp -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:width="16dp" android:height="16dp" android:gravity="top|start" android:left="38dp" android:top="4dp">
+        <rotate android:fromDegrees="45" android:pivotX="50%" android:pivotY="50%">
+            <shape android:shape="rectangle">
+                <solid android:color="#FFFFFF" />
+                <corners android:radius="3dp" />
+            </shape>
+        </rotate>
+    </item>
+    <item android:top="9dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#FFFFFF" />
+            <corners android:radius="18dp" />
+        </shape>
+    </item>
+</layer-list>

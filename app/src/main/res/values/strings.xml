@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">油管字幕</string>
+    <string name="a11y_service_label">油管字幕 · 字幕悬浮层</string>
+    <string name="a11y_service_description">在任意应用（例如 YouTube）上方显示翻译字幕的悬浮层。本服务不读取屏幕内容，也不收集任何数据。</string>
+    <string name="preview_placeholder">字幕会出现在这里 (｡･ω･｡)</string>
+    <string name="toast_overlay_off">悬浮层还没开启，先在 App 里预览一下哦</string>
+    <string name="text_size_label">中文字号：%1$d sp</string>
+    <string name="demo_start">▶ 开始演示</string>
+    <string name="demo_stop">■ 停止演示</string>
+</resources>

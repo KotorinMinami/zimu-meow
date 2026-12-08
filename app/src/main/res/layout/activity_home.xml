@@ -1,0 +1,563 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 背景波点在 MainActivity 里设置（PolkaDotDrawable） -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/page_bg"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:id="@+id/content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- ===== 头图：吉祥物 + 一句状态 + 主按钮（泡泡和小星星是装饰） ===== -->
+        <FrameLayout
+            android:id="@+id/hero"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_hero">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:clipChildren="false"
+                android:clipToPadding="false"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:clipChildren="false"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <!-- 戳一下字幕喵会弹一下、冒出小爱心（tv_mascot_pop） -->
+                    <FrameLayout
+                        android:layout_width="92dp"
+                        android:layout_height="92dp"
+                        android:clipChildren="false">
+
+                        <ImageView
+                            android:id="@+id/img_mascot"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:contentDescription="字幕喵"
+                            android:src="@drawable/ic_mascot" />
+
+                        <TextView
+                            android:id="@+id/tv_mascot_pop"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="top|end"
+                            android:layout_marginTop="4dp"
+                            android:importantForAccessibility="no"
+                            android:text="♡"
+                            android:textColor="#FFFFFF"
+                            android:textSize="20sp"
+                            android:textStyle="bold"
+                            android:visibility="invisible" />
+                    </FrameLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="14dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:shadowColor="#40F2638F"
+                            android:shadowDy="2"
+                            android:shadowRadius="6"
+                            android:text="油管字幕"
+                            android:textColor="#FFFFFF"
+                            android:textSize="28sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="2dp"
+                            android:text="看 YouTube，字幕喵帮你翻成中文 ✿"
+                            android:textColor="#F2FFFFFF"
+                            android:textSize="13sp" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- bubble_bg 顶上有 9dp 的小尖角 -->
+                <TextView
+                    android:id="@+id/tv_bubble"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/bubble_bg"
+                    android:lineSpacingExtra="2dp"
+                    android:paddingStart="14dp"
+                    android:paddingTop="19dp"
+                    android:paddingEnd="14dp"
+                    android:paddingBottom="10dp"
+                    android:textColor="@color/plum"
+                    android:textSize="14sp" />
+
+                <Button
+                    android:id="@+id/btn_open_youtube"
+                    style="@style/KawaiiButton.Hero"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:text="▶  去看 YouTube" />
+
+                <Button
+                    android:id="@+id/btn_open_reddit"
+                    style="@style/KawaiiButton.HeroGlass"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="👽  去逛 Reddit" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:gravity="center"
+                    android:text="在 YouTube / Reddit App 里「分享」→「油管字幕」也行哦"
+                    android:textColor="#E6FFFFFF"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/spark_1"
+                style="@style/Sparkle"
+                android:layout_gravity="top|end"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="20dp"
+                android:text="✦"
+                android:textSize="18sp" />
+
+            <TextView
+                android:id="@+id/spark_2"
+                style="@style/Sparkle"
+                android:layout_gravity="top|end"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="50dp"
+                android:text="✧"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/spark_3"
+                style="@style/Sparkle"
+                android:layout_gravity="bottom|start"
+                android:layout_marginStart="16dp"
+                android:layout_marginBottom="6dp"
+                android:text="✿"
+                android:textSize="12sp" />
+        </FrameLayout>
+
+        <!-- ===== 悬浮层 + 防掉线 ===== -->
+        <TextView style="@style/SectionTitle" android:text="🎀  字幕悬浮层" />
+
+        <LinearLayout style="@style/Card">
+
+            <TextView
+                android:id="@+id/a11y_status"
+                style="@style/Chip" />
+
+            <TextView
+                android:id="@+id/a11y_detail"
+                style="@style/Hint" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btn_open_a11y"
+                    style="@style/KawaiiButton"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.4"
+                    android:text="去开启" />
+
+                <Button
+                    android:id="@+id/btn_app_info"
+                    style="@style/KawaiiButton.Soft"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:layout_weight="1"
+                    android:text="应用信息" />
+            </LinearLayout>
+
+            <View style="@style/Divider" android:layout_marginTop="16dp" />
+
+            <TextView
+                style="@style/FieldLabel"
+                android:layout_marginTop="12dp"
+                android:text="🧸  防掉线小设置（建议都开一下）"
+                android:textColor="@color/plum"
+                android:textStyle="bold" />
+
+            <LinearLayout style="@style/SettingRow">
+
+                <TextView
+                    android:id="@+id/tv_battery"
+                    style="@style/SettingText" />
+
+                <Button
+                    android:id="@+id/btn_battery"
+                    style="@style/KawaiiButton.Small"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="去设置" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/SettingRow">
+
+                <TextView
+                    style="@style/SettingText"
+                    android:text="自启动 / 后台运行\n国产系统里叫法不一样，允许就好" />
+
+                <Button
+                    android:id="@+id/btn_autostart"
+                    style="@style/KawaiiButton.Small"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="去设置" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/SettingRow">
+
+                <TextView
+                    android:id="@+id/tv_autofix"
+                    style="@style/SettingText" />
+
+                <Button
+                    android:id="@+id/btn_autofix"
+                    style="@style/KawaiiButton.Small"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="怎么开" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/Hint"
+                android:text="小技巧：在多任务界面把「油管字幕」下拉锁定，一键清理时就不会被误杀啦。" />
+        </LinearLayout>
+
+        <!-- ===== 大模型 ===== -->
+        <TextView style="@style/SectionTitle" android:text="🍡  翻译大模型" />
+
+        <LinearLayout style="@style/Card">
+
+            <TextView style="@style/FieldLabel" android:layout_marginTop="0dp" android:text="接口地址 Base URL" />
+
+            <EditText
+                android:id="@+id/et_base_url"
+                style="@style/Field"
+                android:hint="如 https://api.deepseek.com"
+                android:inputType="textUri" />
+
+            <TextView style="@style/FieldLabel" android:text="API Key" />
+
+            <EditText
+                android:id="@+id/et_api_key"
+                style="@style/Field"
+                android:hint="sk-…（本地模型可留空）"
+                android:inputType="textPassword" />
+
+            <TextView style="@style/FieldLabel" android:text="模型" />
+
+            <EditText
+                android:id="@+id/et_model"
+                style="@style/Field"
+                android:hint="如 deepseek-chat / qwen-plus"
+                android:inputType="text" />
+
+            <CheckBox
+                android:id="@+id/cb_no_think"
+                style="@style/KawaiiCheck"
+                android:layout_marginTop="6dp"
+                android:checked="true"
+                android:text="关闭思考，出字更快（推荐）" />
+
+            <TextView style="@style/FieldLabel" android:text="翻译成" />
+
+            <EditText
+                android:id="@+id/et_target_lang"
+                style="@style/Field"
+                android:hint="简体中文"
+                android:inputType="text" />
+
+            <TextView
+                android:id="@+id/tv_prompt_header"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="?android:attr/selectableItemBackground"
+                android:paddingTop="8dp"
+                android:paddingBottom="8dp"
+                android:text="✏️  自定义提示词  ▸"
+                android:textColor="@color/plum"
+                android:textSize="14sp" />
+
+            <LinearLayout
+                android:id="@+id/prompt_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView style="@style/FieldLabel" android:layout_marginTop="0dp" android:text="字幕翻译提示词（留空用默认）" />
+
+                <EditText
+                    android:id="@+id/et_prompt_sub"
+                    style="@style/Field"
+                    android:gravity="top|start"
+                    android:inputType="textMultiLine"
+                    android:maxLines="12"
+                    android:minLines="3"
+                    android:textSize="13sp" />
+
+                <TextView style="@style/FieldLabel" android:text="网页翻译提示词（留空用默认）" />
+
+                <EditText
+                    android:id="@+id/et_prompt_page"
+                    style="@style/Field"
+                    android:gravity="top|start"
+                    android:inputType="textMultiLine"
+                    android:maxLines="12"
+                    android:minLines="3"
+                    android:textSize="13sp" />
+
+                <TextView style="@style/FieldLabel" android:text="额外请求参数 JSON（高级，可留空）" />
+
+                <EditText
+                    android:id="@+id/et_extra_body"
+                    style="@style/Field"
+                    android:inputType="textMultiLine|textNoSuggestions"
+                    android:textSize="13sp" />
+
+                <LinearLayout style="@style/SettingRow">
+
+                    <TextView
+                        style="@style/SettingText"
+                        android:text="输出格式要求会自动加在后面，放心改～" />
+
+                    <Button
+                        android:id="@+id/btn_prompt_default"
+                        style="@style/KawaiiButton.Small"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="填入默认" />
+                </LinearLayout>
+
+                <TextView
+                    style="@style/Hint"
+                    android:text="写 {lang} 会替换成上面的目标语言。只想微调的话，点「填入默认」再在后面加几条要求就好，比如「游戏术语保留英文」「语气活泼一点」。" />
+            </LinearLayout>
+
+            <TextView style="@style/FieldLabel" android:text="测试句子" />
+
+            <EditText
+                android:id="@+id/et_probe"
+                style="@style/Field"
+                android:inputType="textMultiLine" />
+
+            <Button
+                android:id="@+id/btn_probe"
+                style="@style/KawaiiButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="保存并试一下 ✧" />
+
+            <TextView
+                style="@style/Hint"
+                android:text="支持任意 OpenAI 兼容接口，只填域名也行；推理模型会自动尝试关掉思考，开发者小工具的日志里能看到每句的首字耗时～" />
+        </LinearLayout>
+
+        <!-- ===== 网页翻译（标题 / 简介 / 评论） ===== -->
+        <TextView style="@style/SectionTitle" android:text="🌐  网页翻译" />
+
+        <LinearLayout style="@style/Card">
+
+            <CheckBox
+                android:id="@+id/cb_page_full"
+                style="@style/KawaiiCheck"
+                android:text="打开 YouTube / Reddit 时整页翻译" />
+
+            <TextView style="@style/FieldLabel" android:text="译文怎么显示" />
+
+            <RadioGroup
+                android:id="@+id/rg_page_mode"
+                style="@style/SegGroup">
+
+                <RadioButton
+                    android:id="@+id/rb_page_dual"
+                    style="@style/SegItem"
+                    android:checked="true"
+                    android:text="双语对照" />
+
+                <RadioButton
+                    android:id="@+id/rb_page_only"
+                    style="@style/SegItem"
+                    android:text="只看译文" />
+            </RadioGroup>
+
+            <TextView
+                style="@style/Hint"
+                android:text="YouTube 翻标题、简介、评论，Reddit 翻帖子标题、正文、评论。\n内置浏览器右边有两颗小按钮（按住能上下拖）：\n「译」开关整页翻译，长按切换双语 / 只看译文；\n「👆」点选翻译——点哪段翻哪段，再点一次还原。\n用的是上面配置的大模型，只翻屏幕附近的内容，翻过的会记住。" />
+        </LinearLayout>
+
+        <!-- ===== 样式 + 试一试 ===== -->
+        <TextView style="@style/SectionTitle" android:text="🌸  字幕样式 · 试一试" />
+
+        <LinearLayout style="@style/Card">
+
+            <FrameLayout
+                android:id="@+id/preview_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/preview_bg"
+                android:minHeight="140dp"
+                android:padding="10dp" />
+
+            <TextView
+                android:id="@+id/text_size_label"
+                style="@style/FieldLabel"
+                android:layout_marginTop="12dp" />
+
+            <SeekBar
+                android:id="@+id/seek_text_size"
+                style="@style/KawaiiSeek" />
+
+            <CheckBox
+                android:id="@+id/cb_show_source"
+                style="@style/KawaiiCheck"
+                android:layout_marginTop="4dp"
+                android:text="同时显示英文原文" />
+
+            <CheckBox
+                android:id="@+id/cb_cat_ears"
+                style="@style/KawaiiCheck"
+                android:text="字幕条加一对小猫耳 🐾" />
+
+            <View style="@style/Divider" android:layout_marginTop="10dp" />
+
+            <TextView style="@style/FieldLabel" android:layout_marginTop="12dp" android:text="演示用哪种翻译" />
+
+            <RadioGroup
+                android:id="@+id/rg_mode"
+                style="@style/SegGroup">
+
+                <RadioButton
+                    android:id="@+id/rb_sim"
+                    style="@style/SegItem"
+                    android:checked="true"
+                    android:text="模拟翻译" />
+
+                <RadioButton
+                    android:id="@+id/rb_llm"
+                    style="@style/SegItem"
+                    android:text="大模型翻译" />
+            </RadioGroup>
+
+            <CheckBox
+                android:id="@+id/cb_prefetch"
+                style="@style/KawaiiCheck"
+                android:layout_marginTop="6dp"
+                android:checked="true"
+                android:text="预翻译后 3 句" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btn_demo"
+                    style="@style/KawaiiButton"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/demo_start" />
+
+                <CheckBox
+                    android:id="@+id/cb_loop"
+                    style="@style/KawaiiCheck"
+                    android:layout_marginStart="12dp"
+                    android:checked="true"
+                    android:text="循环" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/Hint"
+                android:text="开始后可以切到别的 App 看看效果；按住字幕条能上下拖动哦～" />
+        </LinearLayout>
+
+        <!-- ===== 开发者小工具（默认折叠） ===== -->
+        <TextView
+            android:id="@+id/dev_header"
+            style="@style/SectionTitle"
+            android:text="🔧  开发者小工具  ▸" />
+
+        <LinearLayout
+            android:id="@+id/dev_container"
+            style="@style/Card"
+            android:visibility="gone">
+
+            <TextView style="@style/FieldLabel" android:layout_marginTop="0dp" android:text="稳定性记录（进程 / 服务 / 崩溃）" />
+
+            <TextView
+                android:id="@+id/tv_health"
+                style="@style/MonoText"
+                android:hint="（暂无）" />
+
+            <TextView style="@style/FieldLabel" android:text="运行日志" />
+
+            <TextView
+                android:id="@+id/tv_log"
+                style="@style/MonoText"
+                android:hint="（暂无）" />
+
+            <Button
+                android:id="@+id/btn_clear_log"
+                style="@style/KawaiiButton.Small"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="end"
+                android:layout_marginTop="8dp"
+                android:text="清空日志" />
+
+            <TextView style="@style/FieldLabel" android:text="电脑端推送（adb）" />
+
+            <TextView
+                android:id="@+id/adb_help"
+                style="@style/MonoText"
+                android:textSize="10sp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_footer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="8dp"
+            android:gravity="center"
+            android:textColor="@color/plum_soft"
+            android:textSize="12sp" />
+    </LinearLayout>
+</ScrollView>

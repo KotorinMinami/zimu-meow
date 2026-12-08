@@ -1,0 +1,230 @@
+<resources>
+    <style name="AppTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">@color/sakura</item>
+        <item name="android:colorAccent">@color/sakura</item>
+        <item name="android:colorControlNormal">#E9B9CA</item>
+        <item name="android:textColorHint">#C9B6C1</item>
+        <item name="android:windowBackground">@color/page_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:alertDialogTheme">@style/KawaiiDialog</item>
+    </style>
+
+    <style name="BrowserTheme" parent="AppTheme">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- 圆角对话框，按钮用樱花粉 -->
+    <style name="KawaiiDialog" parent="@android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/dialog_bg</item>
+        <item name="android:colorAccent">@color/sakura_deep</item>
+        <item name="android:textColorPrimary">@color/plum</item>
+        <item name="android:textColorSecondary">#7A6874</item>
+    </style>
+
+    <!-- 分区标题：缝线布贴小标签 -->
+    <style name="SectionTitle">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">22dp</item>
+        <item name="android:layout_marginBottom">10dp</item>
+        <item name="android:background">@drawable/section_tag</item>
+        <item name="android:paddingStart">14dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:paddingTop">7dp</item>
+        <item name="android:paddingBottom">7dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/brand</item>
+    </style>
+
+    <!-- card_bg 底下有 4dp 厚边，底部内边距多留一点 -->
+    <style name="Card">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:paddingTop">16dp</item>
+        <item name="android:paddingBottom">20dp</item>
+        <item name="android:background">@drawable/card_bg</item>
+    </style>
+
+    <!-- 头图里一闪一闪的装饰小星星 -->
+    <style name="Sparkle">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:importantForAccessibility">no</item>
+    </style>
+
+    <style name="Divider">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">4dp</item>
+        <item name="android:layout_marginTop">14dp</item>
+        <item name="android:background">@drawable/divider_dashed</item>
+    </style>
+
+    <style name="Hint">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/plum_soft</item>
+        <item name="android:lineSpacingExtra">2dp</item>
+    </style>
+
+    <style name="FieldLabel">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">#8A7884</item>
+    </style>
+
+    <style name="Field">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:importantForAutofill">no</item>
+        <item name="android:background">@drawable/field_bg</item>
+        <item name="android:textCursorDrawable">@drawable/cursor_pink</item>
+        <item name="android:paddingStart">14dp</item>
+        <item name="android:paddingEnd">14dp</item>
+        <item name="android:paddingTop">11dp</item>
+        <item name="android:paddingBottom">11dp</item>
+        <item name="android:layout_marginTop">4dp</item>
+        <item name="android:textColor">@color/plum</item>
+    </style>
+
+    <!-- 可爱风按钮：胶囊形果冻（底部露一圈深色边，按下陷下去），按下压扁、松手 Q 弹 -->
+    <style name="KawaiiButton">
+        <item name="android:background">@drawable/btn_primary</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:paddingStart">18dp</item>
+        <item name="android:paddingEnd">18dp</item>
+        <item name="android:paddingTop">0dp</item>
+        <item name="android:paddingBottom">3dp</item>
+        <item name="android:stateListAnimator">@animator/squish</item>
+    </style>
+
+    <style name="KawaiiButton.Soft">
+        <item name="android:background">@drawable/btn_soft</item>
+        <item name="android:textColor">@color/sakura_deep</item>
+    </style>
+
+    <style name="KawaiiButton.Hero">
+        <item name="android:background">@drawable/btn_hero</item>
+        <item name="android:textColor">@color/sakura_deep</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:paddingBottom">4dp</item>
+    </style>
+
+    <!-- 头图上的第二颗按钮：半透明白色果冻，白字 -->
+    <style name="KawaiiButton.HeroGlass">
+        <item name="android:background">@drawable/btn_hero_glass</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:minHeight">50dp</item>
+    </style>
+
+    <style name="KawaiiButton.Small" parent="KawaiiButton.Soft">
+        <item name="android:minHeight">38dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:paddingStart">14dp</item>
+        <item name="android:paddingEnd">14dp</item>
+    </style>
+
+    <!-- 爱心勾选框 -->
+    <style name="KawaiiCheck">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:button">@drawable/cb_kawaii</item>
+        <item name="android:paddingStart">8dp</item>
+        <item name="android:minHeight">40dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/plum</item>
+    </style>
+
+    <!-- 分段选择（RadioGroup + 去掉圆点的 RadioButton） -->
+    <style name="SegGroup">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">6dp</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:background">@drawable/seg_track</item>
+        <item name="android:padding">4dp</item>
+    </style>
+
+    <style name="SegItem">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:minHeight">38dp</item>
+        <item name="android:button">@null</item>
+        <item name="android:background">@drawable/seg_item</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/seg_text</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- 圆头粉色滑条 + 肉垫滑块 -->
+    <style name="KawaiiSeek">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">6dp</item>
+        <item name="android:progressDrawable">@drawable/seek_track</item>
+        <item name="android:thumb">@drawable/seek_thumb</item>
+        <item name="android:splitTrack">false</item>
+        <item name="android:minHeight">8dp</item>
+        <item name="android:maxHeight">8dp</item>
+    </style>
+
+    <style name="Chip">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:paddingTop">6dp</item>
+        <item name="android:paddingBottom">6dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="SettingRow">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">10dp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:orientation">horizontal</item>
+    </style>
+
+    <style name="SettingText">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_marginEnd">10dp</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/plum</item>
+        <item name="android:lineSpacingExtra">2dp</item>
+    </style>
+
+    <style name="MonoText">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">4dp</item>
+        <item name="android:background">@drawable/field_bg</item>
+        <item name="android:padding">10dp</item>
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textColor">@color/plum</item>
+        <item name="android:textIsSelectable">true</item>
+    </style>
+</resources>

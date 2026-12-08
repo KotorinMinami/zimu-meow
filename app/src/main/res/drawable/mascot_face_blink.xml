@@ -1,0 +1,12 @@
+<!-- 眨眼：眼睛弯成两道线 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <path android:fillColor="#00000000" android:pathData="M38.5,64 Q44,69 49.5,64 M70.5,64 Q76,69 81.5,64"
+        android:strokeColor="#4A3B47" android:strokeLineCap="round" android:strokeWidth="3" />
+    <path android:fillColor="#FF8DB5" android:pathData="M57.5,71 L62.5,71 L60,74 Z" />
+    <path android:fillColor="#00000000" android:pathData="M53,75 Q56.5,80 60,75 Q63.5,80 67,75"
+        android:strokeColor="#4A3B47" android:strokeLineCap="round" android:strokeLineJoin="round" android:strokeWidth="2.4" />
+</vector>
